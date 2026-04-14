@@ -1,16 +1,24 @@
-## Hi there 👋
+<!-- Level 1: Simple bio and stats -->
 
-<!--
-**KiiaS/KiiaS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Kiia!
 
-Here are some ideas to get you started:
+👩🏻‍💻 Software developer sharing my journey and learnings in tech<br/>
+🗨 I care about usability and building intuitive, user-friendly software<br/>
+🎓 Studying Software Development at Oulu University of Applied Sciences<br/>
+💡 Curious about usability, UX, and how small details improve user experience<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔗 Links
+
+🌐 Portfolio: <br/>
+💼 LinkedIn: <br/>
+
+---
+
+### 🧠 Currently
+
+- 🔭 Working on: personal portfolio website <br/>
+- 🎯 Goal: become a full-stack developer <br/>
+
+---
